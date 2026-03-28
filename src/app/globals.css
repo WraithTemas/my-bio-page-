@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@keyframes rainbow {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+.text-rainbow {
+  background-image: linear-gradient(90deg, #ff1550, #ffef42, #38ff90, #2dd3ff, #8b7cfd);
+  background-size: 200% 200%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  animation: rainbow 5s linear infinite;
+}
+
+.avatar-frame {
+  box-shadow: 0 0 0 3px rgba(0, 255, 255, 0.25), 0 0 25px rgba(0, 255, 255, 0.35);
+  border-radius: 9999px;
+}
+
+:root {
+  --background: #000000;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: var(--background);
+  color: white;
+  /* Metinlerin daha pürüzsüz görünmesi için: */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scrollbar'ı gizlemek istersen (Guns.lol'da genellikle yoktur) */
+::-webkit-scrollbar {
+  display: none;
+}
